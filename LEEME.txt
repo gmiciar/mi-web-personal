@@ -1,0 +1,18 @@
+WEB PERSONAL — Icíar Guerrero Maldonado
+
+CONTENIDO
+- index.html: web personal responsive, lista para personalizar y publicar.
+- assets/CV_Iciar_Guerrero.pdf: CV adjunto integrado en la web.
+
+ANTES DE ENTREGAR
+1. Integra el archivo de vídeo-CV en la sección Vídeo-CV; el espacio está preparado, pero el archivo todavía no se ha incorporado a esta carpeta.
+2. El perfil de LinkedIn ya está enlazado. GitHub y otras redes quedan pendientes.
+3. Revisa el texto de FireRisk y añade un enlace público al proyecto si existe.
+4. Publica la carpeta en un servicio de alojamiento web (por ejemplo, GitHub Pages) o reconstruye el contenido en Google Sites. La web todavía no está publicada y no tiene URL pública.
+
+PUBLICACIÓN RÁPIDA CON GITHUB PAGES
+- Crea un repositorio público en GitHub.
+- Sube index.html y la carpeta assets conservando la estructura.
+- En Settings > Pages, configura la publicación desde la rama principal y la carpeta raíz.
+- Espera a que GitHub genere la URL y comprueba que el PDF se abre correctamente.
+- Entrega esa URL en la plataforma de la asignatura.
